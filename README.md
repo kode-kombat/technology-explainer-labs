@@ -1,0 +1,26 @@
+# Kode Kombat: technology explainer labs
+
+Small original, reproducible models for understanding how things work. Python3;
+no paid services, accounts, dependencies or private data required.
+
+- [URL journey](url-journey/): a local HTTP/SQLite server distinguishes HTML,
+  optional JavaScript, native navigation, a separate API request and cache validators.
+  Run `python3 url-journey/lab.py`, then visit http://127.0.0.1:8000/report/42.
+  This plain-HTTP lab does not capture Internet DNS, TLS, QUIC or a CDN.
+- [Phone GPS](phone-gps/pseudorange_model.py): run
+  `python3 phone-gps/pseudorange_model.py`. An explicitly synthetic, flat 2D model
+  demonstrates why receiver clock bias must be estimated with position. It is
+  not a radio receiver, real phone trace, accuracy benchmark or complete 3D GPS.
+
+## Use AI to investigate, then verify
+
+Give an assistant the actual source and output. Ask it to explain a single
+observation, name model assumptions, predict a changed input, and propose a
+check. Run that check. Expected answers in companion articles are authored
+criteria, not invented model conversations. Never paste credentials or private
+location records. Read code before running it.
+
+Tutorials and written explanations: https://kodekombat.com/learn
+
+These are educational fixtures with stated limits, not production servers or
+navigation software. No third-party character artwork or narration is included.
