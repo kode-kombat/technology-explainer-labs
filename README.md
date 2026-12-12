@@ -24,3 +24,8 @@ Tutorials and written explanations: https://kodekombat.com/learn
 
 These are educational fixtures with stated limits, not production servers or
 navigation software. No third-party character artwork or narration is included.
+
+Additional original labs:
+
+- [C to machine instructions](code-to-machine/)
+- [Node waiting and a blocked callback](node-runtime/)
