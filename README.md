@@ -29,3 +29,10 @@ Additional original labs:
 
 - [C to machine instructions](code-to-machine/)
 - [Node waiting and a blocked callback](node-runtime/)
+
+- [Password verification](password-verification/): run
+  `python3 password-verification/verifier_lab.py`. Public fictional scrypt fixtures
+  show enrollment, per-account salts, candidate replay and the limits of copied
+  verifiers. Fixed salts are for reproducibility, not real enrollment guidance.
+  Sequential derivations use a memory-cost setting associated with about 128 MiB;
+  see the lab README for actual tested versions, settings and boundaries.
