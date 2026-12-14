@@ -1,7 +1,9 @@
 # Kode Kombat: technology explainer labs
 
-Small original, reproducible models for understanding how things work. Python3;
-no paid services, accounts, dependencies or private data required.
+Small original, reproducible models for understanding how things work. Most labs
+use the Python 3 standard library; the JPEG lab requires the pinned Pillow version
+listed in its setup instructions. No paid services, accounts or private data are
+required.
 
 - [URL journey](url-journey/): a local HTTP/SQLite server distinguishes HTML,
   optional JavaScript, native navigation, a separate API request and cache validators.
