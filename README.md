@@ -79,3 +79,7 @@ Both labs use the Python standard library and public toy data, with no server,
 package installation, credentials or hosted service. Their READMEs record tested
 versions and limits; other Python, SQLite or zlib builds can change plans or sizes.
 No universal speed, compression ratio, entropy or secure-erasure claim follows.
+
+
+- [QR codes: original local encode, cover and decode controls](qr-codes/README.md)
+- [Browser caching: fresh, revalidated and discarded shopping lists](browser-cache/README.md)

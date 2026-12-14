@@ -1,0 +1,466 @@
+{
+  "additional_white_border_modules" : 4,
+  "decoder" : "Apple Vision VNDetectBarcodesRequest QR",
+  "generator" : "Apple CoreImage CIQRCodeGenerator",
+  "integer_scale" : 16,
+  "limits" : "Original digital-image experiment, two plaintext payloads, four correction levels and one decoder. Masks use fixed native coordinates and equal area, not equal corrupted codewords. Rotated controls have no cover. Changing level may change symbol size and mask. No physical camera, printing, network, damage guarantee or causal internal decoder-stage diagnosis.",
+  "platform" : "Version 26.0.1 (Build 25A362)",
+  "results" : [
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, milk; apples, bread, milk."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 624,
+      "level" : "L",
+      "name" : "L-control",
+      "native_extent_units" : 31,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "control",
+      "white_cover_cells" : 0
+    },
+    {
+      "decoded" : [
+
+      ],
+      "exact_payload_recovered" : false,
+      "image_side_pixels" : 624,
+      "level" : "L",
+      "name" : "L-middle",
+      "native_extent_units" : 31,
+      "patch_native_origin_bottom_left" : [
+        11,
+        11
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "middle",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+
+      ],
+      "exact_payload_recovered" : false,
+      "image_side_pixels" : 624,
+      "level" : "L",
+      "name" : "L-corner",
+      "native_extent_units" : 31,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "corner",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+
+      ],
+      "exact_payload_recovered" : false,
+      "image_side_pixels" : 624,
+      "level" : "L",
+      "name" : "L-opposite-corner",
+      "native_extent_units" : 31,
+      "patch_native_origin_bottom_left" : [
+        21,
+        21
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "opposite-corner",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, milk; apples, bread, milk."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 624,
+      "level" : "L",
+      "name" : "L-rotated",
+      "native_extent_units" : 31,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 90,
+      "variant" : "rotated",
+      "white_cover_cells" : 0
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, tea; apples, bread, tea."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 624,
+      "level" : "L",
+      "name" : "L-changed-payload",
+      "native_extent_units" : 31,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, tea; apples, bread, tea.",
+      "payload_utf8_bytes" : 53,
+      "rotation_degrees" : 0,
+      "variant" : "changed-payload",
+      "white_cover_cells" : 0
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, milk; apples, bread, milk."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 688,
+      "level" : "M",
+      "name" : "M-control",
+      "native_extent_units" : 35,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "control",
+      "white_cover_cells" : 0
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, milk; apples, bread, milk."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 688,
+      "level" : "M",
+      "name" : "M-middle",
+      "native_extent_units" : 35,
+      "patch_native_origin_bottom_left" : [
+        13,
+        13
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "middle",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+
+      ],
+      "exact_payload_recovered" : false,
+      "image_side_pixels" : 688,
+      "level" : "M",
+      "name" : "M-corner",
+      "native_extent_units" : 35,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "corner",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+
+      ],
+      "exact_payload_recovered" : false,
+      "image_side_pixels" : 688,
+      "level" : "M",
+      "name" : "M-opposite-corner",
+      "native_extent_units" : 35,
+      "patch_native_origin_bottom_left" : [
+        25,
+        25
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "opposite-corner",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, milk; apples, bread, milk."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 688,
+      "level" : "M",
+      "name" : "M-rotated",
+      "native_extent_units" : 35,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 90,
+      "variant" : "rotated",
+      "white_cover_cells" : 0
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, tea; apples, bread, tea."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 688,
+      "level" : "M",
+      "name" : "M-changed-payload",
+      "native_extent_units" : 35,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, tea; apples, bread, tea.",
+      "payload_utf8_bytes" : 53,
+      "rotation_degrees" : 0,
+      "variant" : "changed-payload",
+      "white_cover_cells" : 0
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, milk; apples, bread, milk."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 752,
+      "level" : "Q",
+      "name" : "Q-control",
+      "native_extent_units" : 39,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "control",
+      "white_cover_cells" : 0
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, milk; apples, bread, milk."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 752,
+      "level" : "Q",
+      "name" : "Q-middle",
+      "native_extent_units" : 39,
+      "patch_native_origin_bottom_left" : [
+        15,
+        15
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "middle",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+
+      ],
+      "exact_payload_recovered" : false,
+      "image_side_pixels" : 752,
+      "level" : "Q",
+      "name" : "Q-corner",
+      "native_extent_units" : 39,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "corner",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+
+      ],
+      "exact_payload_recovered" : false,
+      "image_side_pixels" : 752,
+      "level" : "Q",
+      "name" : "Q-opposite-corner",
+      "native_extent_units" : 39,
+      "patch_native_origin_bottom_left" : [
+        29,
+        29
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "opposite-corner",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, milk; apples, bread, milk."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 752,
+      "level" : "Q",
+      "name" : "Q-rotated",
+      "native_extent_units" : 39,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 90,
+      "variant" : "rotated",
+      "white_cover_cells" : 0
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, tea; apples, bread, tea."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 752,
+      "level" : "Q",
+      "name" : "Q-changed-payload",
+      "native_extent_units" : 39,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, tea; apples, bread, tea.",
+      "payload_utf8_bytes" : 53,
+      "rotation_degrees" : 0,
+      "variant" : "changed-payload",
+      "white_cover_cells" : 0
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, milk; apples, bread, milk."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 816,
+      "level" : "H",
+      "name" : "H-control",
+      "native_extent_units" : 43,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "control",
+      "white_cover_cells" : 0
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, milk; apples, bread, milk."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 816,
+      "level" : "H",
+      "name" : "H-middle",
+      "native_extent_units" : 43,
+      "patch_native_origin_bottom_left" : [
+        17,
+        17
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "middle",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+
+      ],
+      "exact_payload_recovered" : false,
+      "image_side_pixels" : 816,
+      "level" : "H",
+      "name" : "H-corner",
+      "native_extent_units" : 43,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "corner",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+
+      ],
+      "exact_payload_recovered" : false,
+      "image_side_pixels" : 816,
+      "level" : "H",
+      "name" : "H-opposite-corner",
+      "native_extent_units" : 43,
+      "patch_native_origin_bottom_left" : [
+        33,
+        33
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 0,
+      "variant" : "opposite-corner",
+      "white_cover_cells" : 81
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, milk; apples, bread, milk."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 816,
+      "level" : "H",
+      "name" : "H-rotated",
+      "native_extent_units" : 43,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, milk; apples, bread, milk.",
+      "payload_utf8_bytes" : 55,
+      "rotation_degrees" : 90,
+      "variant" : "rotated",
+      "white_cover_cells" : 0
+    },
+    {
+      "decoded" : [
+        "GROCERY LIST: apples, bread, tea; apples, bread, tea."
+      ],
+      "exact_payload_recovered" : true,
+      "image_side_pixels" : 816,
+      "level" : "H",
+      "name" : "H-changed-payload",
+      "native_extent_units" : 43,
+      "patch_native_origin_bottom_left" : [
+        1,
+        1
+      ],
+      "payload" : "GROCERY LIST: apples, bread, tea; apples, bread, tea.",
+      "payload_utf8_bytes" : 53,
+      "rotation_degrees" : 0,
+      "variant" : "changed-payload",
+      "white_cover_cells" : 0
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# cache_lab.py: Python 3.11+ standard library only; no pip dependencies.
+# Optional browser_probe.cjs: Node.js 20+, npm install playwright; installed Google Chrome.

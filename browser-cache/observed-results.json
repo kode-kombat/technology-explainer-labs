@@ -1,0 +1,451 @@
+{
+  "observed_at": "2026-12-14T07:28:33.135Z",
+  "browser": "159.0.8154.58",
+  "browser_channel": "chrome",
+  "python": "3.11.15",
+  "platform": "darwin",
+  "method": "Fresh contexts; default same-origin Fetch; cache enabled; no routing; service workers blocked; loopback only.",
+  "limits": "One Chrome build. Not reload, hard reload, history/bfcache, CDN, privacy erasure, or a multi-browser claim.",
+  "cases": [
+    {
+      "policy": "fresh",
+      "reads": [
+        {
+          "url": "/fresh/shopping.txt",
+          "status": 200,
+          "body": "milk\n",
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, max-age=6",
+          "elapsed_ms": 1.6999998092651367
+        },
+        {
+          "url": "/fresh/shopping.txt",
+          "status": 200,
+          "body": "milk\n",
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, max-age=6",
+          "elapsed_ms": 0.2999997138977051
+        },
+        {
+          "url": "/fresh/shopping.txt",
+          "status": 200,
+          "body": "milk\nbread\n",
+          "etag": "\"a6fb55c103b6\"",
+          "cache_control": "private, max-age=6",
+          "elapsed_ms": 1.5999999046325684
+        }
+      ],
+      "checkpoints": [
+        {
+          "name": "before_expiry",
+          "origin": "milk\nbread\n",
+          "requests_since_start": 1,
+          "elapsed_ms": 8
+        }
+      ],
+      "server_requests": [
+        {
+          "sequence": 1,
+          "path": "/fresh/shopping.txt",
+          "status": 200,
+          "if_none_match": null,
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, max-age=6",
+          "request_cache_control": null,
+          "body_bytes": 5,
+          "representation_sha256": "28b3e2baaf822711e28e8abc0228b6970dfe70432b4890dfee92f352959d27e0",
+          "monotonic": 3590318.229241875
+        },
+        {
+          "sequence": 2,
+          "path": "/fresh/shopping.txt",
+          "status": 200,
+          "if_none_match": "\"28b3e2baaf82\"",
+          "etag": "\"a6fb55c103b6\"",
+          "cache_control": "private, max-age=6",
+          "request_cache_control": null,
+          "body_bytes": 11,
+          "representation_sha256": "a6fb55c103b69eb0a92f8875bd9f448d7f52102939c44fe5c57d58122e64ce8d",
+          "monotonic": 3590325.340014833
+        }
+      ],
+      "network": [
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 404
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "response",
+          "url": "/fresh/shopping.txt",
+          "status": 200,
+          "fromDiskCache": false,
+          "fromServiceWorker": false
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "response",
+          "url": "/fresh/shopping.txt",
+          "status": 200,
+          "fromDiskCache": true,
+          "fromServiceWorker": false
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "response",
+          "url": "/fresh/shopping.txt",
+          "status": 200,
+          "fromDiskCache": false,
+          "fromServiceWorker": false
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "policy": "validate",
+      "reads": [
+        {
+          "url": "/validate/shopping.txt",
+          "status": 200,
+          "body": "milk\n",
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, no-cache",
+          "elapsed_ms": 0.6999998092651367
+        },
+        {
+          "url": "/validate/shopping.txt",
+          "status": 200,
+          "body": "milk\n",
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, no-cache",
+          "elapsed_ms": 0.5999999046325684
+        },
+        {
+          "url": "/validate/shopping.txt",
+          "status": 200,
+          "body": "milk\nbread\n",
+          "etag": "\"a6fb55c103b6\"",
+          "cache_control": "private, no-cache",
+          "elapsed_ms": 0.39999961853027344
+        }
+      ],
+      "checkpoints": [],
+      "server_requests": [
+        {
+          "sequence": 3,
+          "path": "/validate/shopping.txt",
+          "status": 200,
+          "if_none_match": null,
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, no-cache",
+          "request_cache_control": null,
+          "body_bytes": 5,
+          "representation_sha256": "28b3e2baaf822711e28e8abc0228b6970dfe70432b4890dfee92f352959d27e0",
+          "monotonic": 3590325.47325175
+        },
+        {
+          "sequence": 4,
+          "path": "/validate/shopping.txt",
+          "status": 304,
+          "if_none_match": "\"28b3e2baaf82\"",
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, no-cache",
+          "request_cache_control": null,
+          "body_bytes": 0,
+          "representation_sha256": "28b3e2baaf822711e28e8abc0228b6970dfe70432b4890dfee92f352959d27e0",
+          "monotonic": 3590325.474446333
+        },
+        {
+          "sequence": 5,
+          "path": "/validate/shopping.txt",
+          "status": 200,
+          "if_none_match": "\"28b3e2baaf82\"",
+          "etag": "\"a6fb55c103b6\"",
+          "cache_control": "private, no-cache",
+          "request_cache_control": null,
+          "body_bytes": 11,
+          "representation_sha256": "a6fb55c103b69eb0a92f8875bd9f448d7f52102939c44fe5c57d58122e64ce8d",
+          "monotonic": 3590325.476528458
+        }
+      ],
+      "network": [
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "response",
+          "url": "/validate/shopping.txt",
+          "status": 200,
+          "fromDiskCache": false,
+          "fromServiceWorker": false
+        },
+        {
+          "kind": "wire-extra",
+          "status": 304
+        },
+        {
+          "kind": "response",
+          "url": "/validate/shopping.txt",
+          "status": 200,
+          "fromDiskCache": false,
+          "fromServiceWorker": false
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "response",
+          "url": "/validate/shopping.txt",
+          "status": 200,
+          "fromDiskCache": false,
+          "fromServiceWorker": false
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "policy": "discard",
+      "reads": [
+        {
+          "url": "/discard/shopping.txt",
+          "status": 200,
+          "body": "milk\n",
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, no-store",
+          "elapsed_ms": 0.6000003814697266
+        },
+        {
+          "url": "/discard/shopping.txt",
+          "status": 200,
+          "body": "milk\n",
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, no-store",
+          "elapsed_ms": 0.9000000953674316
+        }
+      ],
+      "checkpoints": [],
+      "server_requests": [
+        {
+          "sequence": 6,
+          "path": "/discard/shopping.txt",
+          "status": 200,
+          "if_none_match": null,
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, no-store",
+          "request_cache_control": null,
+          "body_bytes": 5,
+          "representation_sha256": "28b3e2baaf822711e28e8abc0228b6970dfe70432b4890dfee92f352959d27e0",
+          "monotonic": 3590325.591571833
+        },
+        {
+          "sequence": 7,
+          "path": "/discard/shopping.txt",
+          "status": 200,
+          "if_none_match": null,
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, no-store",
+          "request_cache_control": null,
+          "body_bytes": 5,
+          "representation_sha256": "28b3e2baaf822711e28e8abc0228b6970dfe70432b4890dfee92f352959d27e0",
+          "monotonic": 3590325.593491875
+        }
+      ],
+      "network": [
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "response",
+          "url": "/discard/shopping.txt",
+          "status": 200,
+          "fromDiskCache": false,
+          "fromServiceWorker": false
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "response",
+          "url": "/discard/shopping.txt",
+          "status": 200,
+          "fromDiskCache": false,
+          "fromServiceWorker": false
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "policy": "versioned",
+      "reads": [
+        {
+          "url": "/versioned/shopping.v1.txt",
+          "status": 200,
+          "body": "milk\n",
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, max-age=31536000, immutable",
+          "elapsed_ms": 0.6999998092651367
+        },
+        {
+          "url": "/versioned/shopping.v1.txt",
+          "status": 200,
+          "body": "milk\n",
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, max-age=31536000, immutable",
+          "elapsed_ms": 0.3000001907348633
+        },
+        {
+          "url": "/versioned/shopping.v2.txt",
+          "status": 200,
+          "body": "milk\nbread\n",
+          "etag": "\"a6fb55c103b6\"",
+          "cache_control": "private, max-age=31536000, immutable",
+          "elapsed_ms": 0.5
+        }
+      ],
+      "checkpoints": [],
+      "server_requests": [
+        {
+          "sequence": 8,
+          "path": "/versioned/shopping.v1.txt",
+          "status": 200,
+          "if_none_match": null,
+          "etag": "\"28b3e2baaf82\"",
+          "cache_control": "private, max-age=31536000, immutable",
+          "request_cache_control": null,
+          "body_bytes": 5,
+          "representation_sha256": "28b3e2baaf822711e28e8abc0228b6970dfe70432b4890dfee92f352959d27e0",
+          "monotonic": 3590325.716116583
+        },
+        {
+          "sequence": 9,
+          "path": "/versioned/shopping.v2.txt",
+          "status": 200,
+          "if_none_match": null,
+          "etag": "\"a6fb55c103b6\"",
+          "cache_control": "private, max-age=31536000, immutable",
+          "request_cache_control": null,
+          "body_bytes": 11,
+          "representation_sha256": "a6fb55c103b69eb0a92f8875bd9f448d7f52102939c44fe5c57d58122e64ce8d",
+          "monotonic": 3590325.719117875
+        }
+      ],
+      "network": [
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "response",
+          "url": "/versioned/shopping.v1.txt",
+          "status": 200,
+          "fromDiskCache": false,
+          "fromServiceWorker": false
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "response",
+          "url": "/versioned/shopping.v1.txt",
+          "status": 200,
+          "fromDiskCache": true,
+          "fromServiceWorker": false
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        },
+        {
+          "kind": "response",
+          "url": "/versioned/shopping.v2.txt",
+          "status": 200,
+          "fromDiskCache": false,
+          "fromServiceWorker": false
+        },
+        {
+          "kind": "wire-extra",
+          "status": 200
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+macOS with Swift and native CoreImage, Vision, ImageIO, UniformTypeIdentifiers
+No third-party dependencies or network calls
