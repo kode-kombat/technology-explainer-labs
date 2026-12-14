@@ -1,0 +1,46 @@
+{
+  "python": "3.11.15",
+  "encoding": "UTF-8",
+  "cases": [
+    {
+      "label": "ASCII A",
+      "text": "A",
+      "code_points": [
+        "U+0041"
+      ],
+      "code_point_count": 1,
+      "utf8_bytes": 1,
+      "hex": "41",
+      "file_bytes": 1,
+      "roundtrip_exact": true
+    },
+    {
+      "label": "U+00E9",
+      "text": "é",
+      "code_points": [
+        "U+00E9"
+      ],
+      "code_point_count": 1,
+      "utf8_bytes": 2,
+      "hex": "C3 A9",
+      "file_bytes": 2,
+      "roundtrip_exact": true
+    },
+    {
+      "label": "two U+00E9",
+      "text": "éé",
+      "code_points": [
+        "U+00E9",
+        "U+00E9"
+      ],
+      "code_point_count": 2,
+      "utf8_bytes": 4,
+      "hex": "C3 A9 C3 A9",
+      "file_bytes": 4,
+      "roundtrip_exact": true
+    }
+  ],
+  "owned_temporary_directory_removed": true,
+  "no_BOM_or_newline_added": true,
+  "network_calls": 0
+}

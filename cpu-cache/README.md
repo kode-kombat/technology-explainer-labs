@@ -1,0 +1,3 @@
+# Original read-only cache model
+
+Python3.11+ standard library only; tested3.11.15. Run `python3 cache_model.py > my-cache-proof.json` in a fresh directory. No packages, network, hardware counters, data writes or timing measurements. Synthetic4×4row-major table,4Bvalues,16Blines, initially empty cache; not CPython actual allocation. Nine deterministic cases test locality, capacity, direct mapping and a two-way repair, with complete line/set/tag/offset/before/after traces. Row/column both16loads/sum120, respectively4/16misses. Two ways at two-line capacity repair the0/32alternation but not a four-line column cycle. No speed, latency, DRAMtransaction, coherence, write or hardware-prefetch claim. Preserve the provided observed proof; select your own new output path.

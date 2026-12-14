@@ -1,0 +1,6012 @@
+{
+  "model": "Original read-only line cache; allocating misses; LRU replacement within indexed set",
+  "word_bytes": 4,
+  "line_bytes": 16,
+  "values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "layout": "Synthetic contiguous row-major4x4; not CPython list allocation",
+  "cases": [
+    {
+      "name": "row_major",
+      "capacity_lines": 2,
+      "ways": 1,
+      "sets": 2,
+      "addresses": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60
+      ],
+      "loads": 16,
+      "sum": 120,
+      "hits": 12,
+      "misses": 4,
+      "modeled_line_fills": 4,
+      "trace": [
+        {
+          "step": 1,
+          "address": 0,
+          "line": 0,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 0,
+          "evicted_line": null,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 1,
+          "before": [
+            [],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 2,
+          "address": 4,
+          "line": 0,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 0,
+          "hit": true,
+          "value": 1,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 1,
+          "misses_so_far": 1,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 2
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 3,
+          "address": 8,
+          "line": 0,
+          "offset_bytes": 8,
+          "set": 0,
+          "tag": 0,
+          "hit": true,
+          "value": 2,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 2,
+          "misses_so_far": 1,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 2
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 3
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 4,
+          "address": 12,
+          "line": 0,
+          "offset_bytes": 12,
+          "set": 0,
+          "tag": 0,
+          "hit": true,
+          "value": 3,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 3,
+          "misses_so_far": 1,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 3
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 4
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 5,
+          "address": 16,
+          "line": 1,
+          "offset_bytes": 0,
+          "set": 1,
+          "tag": 0,
+          "hit": false,
+          "value": 4,
+          "evicted_line": null,
+          "fetched_values": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "hits_so_far": 3,
+          "misses_so_far": 2,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 4
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 4
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 5
+              }
+            ]
+          ]
+        },
+        {
+          "step": 6,
+          "address": 20,
+          "line": 1,
+          "offset_bytes": 4,
+          "set": 1,
+          "tag": 0,
+          "hit": true,
+          "value": 5,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 4,
+          "misses_so_far": 2,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 4
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 5
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 4
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ]
+          ]
+        },
+        {
+          "step": 7,
+          "address": 24,
+          "line": 1,
+          "offset_bytes": 8,
+          "set": 1,
+          "tag": 0,
+          "hit": true,
+          "value": 6,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 5,
+          "misses_so_far": 2,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 4
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 4
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 7
+              }
+            ]
+          ]
+        },
+        {
+          "step": 8,
+          "address": 28,
+          "line": 1,
+          "offset_bytes": 12,
+          "set": 1,
+          "tag": 0,
+          "hit": true,
+          "value": 7,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 6,
+          "misses_so_far": 2,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 4
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 7
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 4
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 9,
+          "address": 32,
+          "line": 2,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 8,
+          "evicted_line": 0,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 6,
+          "misses_so_far": 3,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 4
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 10,
+          "address": 36,
+          "line": 2,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 1,
+          "hit": true,
+          "value": 9,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 7,
+          "misses_so_far": 3,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 10
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 11,
+          "address": 40,
+          "line": 2,
+          "offset_bytes": 8,
+          "set": 0,
+          "tag": 1,
+          "hit": true,
+          "value": 10,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 8,
+          "misses_so_far": 3,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 10
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 12,
+          "address": 44,
+          "line": 2,
+          "offset_bytes": 12,
+          "set": 0,
+          "tag": 1,
+          "hit": true,
+          "value": 11,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 9,
+          "misses_so_far": 3,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 12
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 13,
+          "address": 48,
+          "line": 3,
+          "offset_bytes": 0,
+          "set": 1,
+          "tag": 1,
+          "hit": false,
+          "value": 12,
+          "evicted_line": 1,
+          "fetched_values": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "hits_so_far": 9,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 12
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 12
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 13
+              }
+            ]
+          ]
+        },
+        {
+          "step": 14,
+          "address": 52,
+          "line": 3,
+          "offset_bytes": 4,
+          "set": 1,
+          "tag": 1,
+          "hit": true,
+          "value": 13,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 10,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 12
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 13
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 12
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 14
+              }
+            ]
+          ]
+        },
+        {
+          "step": 15,
+          "address": 56,
+          "line": 3,
+          "offset_bytes": 8,
+          "set": 1,
+          "tag": 1,
+          "hit": true,
+          "value": 14,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 11,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 12
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 14
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 12
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 15
+              }
+            ]
+          ]
+        },
+        {
+          "step": 16,
+          "address": 60,
+          "line": 3,
+          "offset_bytes": 12,
+          "set": 1,
+          "tag": 1,
+          "hit": true,
+          "value": 15,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 12,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 12
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 15
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 12
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 16
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "column_major",
+      "capacity_lines": 2,
+      "ways": 1,
+      "sets": 2,
+      "addresses": [
+        0,
+        16,
+        32,
+        48,
+        4,
+        20,
+        36,
+        52,
+        8,
+        24,
+        40,
+        56,
+        12,
+        28,
+        44,
+        60
+      ],
+      "loads": 16,
+      "sum": 120,
+      "hits": 0,
+      "misses": 16,
+      "modeled_line_fills": 16,
+      "trace": [
+        {
+          "step": 1,
+          "address": 0,
+          "line": 0,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 0,
+          "evicted_line": null,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 1,
+          "before": [
+            [],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 2,
+          "address": 16,
+          "line": 1,
+          "offset_bytes": 0,
+          "set": 1,
+          "tag": 0,
+          "hit": false,
+          "value": 4,
+          "evicted_line": null,
+          "fetched_values": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 2,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ]
+          ]
+        },
+        {
+          "step": 3,
+          "address": 32,
+          "line": 2,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 8,
+          "evicted_line": 0,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 3,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ]
+          ]
+        },
+        {
+          "step": 4,
+          "address": 48,
+          "line": 3,
+          "offset_bytes": 0,
+          "set": 1,
+          "tag": 1,
+          "hit": false,
+          "value": 12,
+          "evicted_line": 1,
+          "fetched_values": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ]
+        },
+        {
+          "step": 5,
+          "address": 4,
+          "line": 0,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 1,
+          "evicted_line": 2,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 5,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ]
+        },
+        {
+          "step": 6,
+          "address": 20,
+          "line": 1,
+          "offset_bytes": 4,
+          "set": 1,
+          "tag": 0,
+          "hit": false,
+          "value": 5,
+          "evicted_line": 3,
+          "fetched_values": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 6,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ]
+          ]
+        },
+        {
+          "step": 7,
+          "address": 36,
+          "line": 2,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 9,
+          "evicted_line": 0,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 7,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ]
+          ]
+        },
+        {
+          "step": 8,
+          "address": 52,
+          "line": 3,
+          "offset_bytes": 4,
+          "set": 1,
+          "tag": 1,
+          "hit": false,
+          "value": 13,
+          "evicted_line": 1,
+          "fetched_values": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 8,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 9,
+          "address": 8,
+          "line": 0,
+          "offset_bytes": 8,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 2,
+          "evicted_line": 2,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 9,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 10,
+          "address": 24,
+          "line": 1,
+          "offset_bytes": 8,
+          "set": 1,
+          "tag": 0,
+          "hit": false,
+          "value": 6,
+          "evicted_line": 3,
+          "fetched_values": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 10,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ]
+          ]
+        },
+        {
+          "step": 11,
+          "address": 40,
+          "line": 2,
+          "offset_bytes": 8,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 10,
+          "evicted_line": 0,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 11,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ]
+          ]
+        },
+        {
+          "step": 12,
+          "address": 56,
+          "line": 3,
+          "offset_bytes": 8,
+          "set": 1,
+          "tag": 1,
+          "hit": false,
+          "value": 14,
+          "evicted_line": 1,
+          "fetched_values": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 12,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ]
+        },
+        {
+          "step": 13,
+          "address": 12,
+          "line": 0,
+          "offset_bytes": 12,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 3,
+          "evicted_line": 2,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 13,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ]
+        },
+        {
+          "step": 14,
+          "address": 28,
+          "line": 1,
+          "offset_bytes": 12,
+          "set": 1,
+          "tag": 0,
+          "hit": false,
+          "value": 7,
+          "evicted_line": 3,
+          "fetched_values": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 14,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              }
+            ]
+          ]
+        },
+        {
+          "step": 15,
+          "address": 44,
+          "line": 2,
+          "offset_bytes": 12,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 11,
+          "evicted_line": 0,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 15,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 15
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              }
+            ]
+          ]
+        },
+        {
+          "step": 16,
+          "address": 60,
+          "line": 3,
+          "offset_bytes": 12,
+          "set": 1,
+          "tag": 1,
+          "hit": false,
+          "value": 15,
+          "evicted_line": 1,
+          "fetched_values": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 16,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 15
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 15
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 1,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 16
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temporal_repeat",
+      "capacity_lines": 2,
+      "ways": 1,
+      "sets": 2,
+      "addresses": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "loads": 4,
+      "sum": 4,
+      "hits": 3,
+      "misses": 1,
+      "modeled_line_fills": 1,
+      "trace": [
+        {
+          "step": 1,
+          "address": 4,
+          "line": 0,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 1,
+          "evicted_line": null,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 1,
+          "before": [
+            [],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 2,
+          "address": 4,
+          "line": 0,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 0,
+          "hit": true,
+          "value": 1,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 1,
+          "misses_so_far": 1,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 2
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 3,
+          "address": 4,
+          "line": 0,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 0,
+          "hit": true,
+          "value": 1,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 2,
+          "misses_so_far": 1,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 2
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 3
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 4,
+          "address": 4,
+          "line": 0,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 0,
+          "hit": true,
+          "value": 1,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 3,
+          "misses_so_far": 1,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 3
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 4
+              }
+            ],
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "name": "column_two_way",
+      "capacity_lines": 2,
+      "ways": 2,
+      "sets": 1,
+      "addresses": [
+        0,
+        16,
+        32,
+        48,
+        4,
+        20,
+        36,
+        52,
+        8,
+        24,
+        40,
+        56,
+        12,
+        28,
+        44,
+        60
+      ],
+      "loads": 16,
+      "sum": 120,
+      "hits": 0,
+      "misses": 16,
+      "modeled_line_fills": 16,
+      "trace": [
+        {
+          "step": 1,
+          "address": 0,
+          "line": 0,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 0,
+          "evicted_line": null,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 1,
+          "before": [
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ]
+          ]
+        },
+        {
+          "step": 2,
+          "address": 16,
+          "line": 1,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 4,
+          "evicted_line": null,
+          "fetched_values": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 2,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              },
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ]
+          ]
+        },
+        {
+          "step": 3,
+          "address": 32,
+          "line": 2,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 2,
+          "hit": false,
+          "value": 8,
+          "evicted_line": 0,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 3,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              },
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ]
+          ]
+        },
+        {
+          "step": 4,
+          "address": 48,
+          "line": 3,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 3,
+          "hit": false,
+          "value": 12,
+          "evicted_line": 1,
+          "fetched_values": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              },
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ]
+        },
+        {
+          "step": 5,
+          "address": 4,
+          "line": 0,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 1,
+          "evicted_line": 2,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 5,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              },
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              },
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ]
+          ]
+        },
+        {
+          "step": 6,
+          "address": 20,
+          "line": 1,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 5,
+          "evicted_line": 3,
+          "fetched_values": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 6,
+          "before": [
+            [
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              },
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              },
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ]
+          ]
+        },
+        {
+          "step": 7,
+          "address": 36,
+          "line": 2,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 2,
+          "hit": false,
+          "value": 9,
+          "evicted_line": 0,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 7,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              },
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ]
+          ]
+        },
+        {
+          "step": 8,
+          "address": 52,
+          "line": 3,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 3,
+          "hit": false,
+          "value": 13,
+          "evicted_line": 1,
+          "fetched_values": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 8,
+          "before": [
+            [
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              },
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 9,
+          "address": 8,
+          "line": 0,
+          "offset_bytes": 8,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 2,
+          "evicted_line": 2,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 9,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              },
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              },
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ]
+          ]
+        },
+        {
+          "step": 10,
+          "address": 24,
+          "line": 1,
+          "offset_bytes": 8,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 6,
+          "evicted_line": 3,
+          "fetched_values": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 10,
+          "before": [
+            [
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              },
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              },
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ]
+          ]
+        },
+        {
+          "step": 11,
+          "address": 40,
+          "line": 2,
+          "offset_bytes": 8,
+          "set": 0,
+          "tag": 2,
+          "hit": false,
+          "value": 10,
+          "evicted_line": 0,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 11,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              },
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ]
+          ]
+        },
+        {
+          "step": 12,
+          "address": 56,
+          "line": 3,
+          "offset_bytes": 8,
+          "set": 0,
+          "tag": 3,
+          "hit": false,
+          "value": 14,
+          "evicted_line": 1,
+          "fetched_values": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 12,
+          "before": [
+            [
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              },
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ]
+        },
+        {
+          "step": 13,
+          "address": 12,
+          "line": 0,
+          "offset_bytes": 12,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 3,
+          "evicted_line": 2,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 13,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              },
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              },
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ]
+          ]
+        },
+        {
+          "step": 14,
+          "address": 28,
+          "line": 1,
+          "offset_bytes": 12,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 7,
+          "evicted_line": 3,
+          "fetched_values": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 14,
+          "before": [
+            [
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              },
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              },
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              }
+            ]
+          ]
+        },
+        {
+          "step": 15,
+          "address": 44,
+          "line": 2,
+          "offset_bytes": 12,
+          "set": 0,
+          "tag": 2,
+          "hit": false,
+          "value": 11,
+          "evicted_line": 0,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 15,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              },
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 15
+              }
+            ]
+          ]
+        },
+        {
+          "step": 16,
+          "address": 60,
+          "line": 3,
+          "offset_bytes": 12,
+          "set": 0,
+          "tag": 3,
+          "hit": false,
+          "value": 15,
+          "evicted_line": 1,
+          "fetched_values": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 16,
+          "before": [
+            [
+              {
+                "line": 1,
+                "tag": 1,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 15
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 15
+              },
+              {
+                "line": 3,
+                "tag": 3,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 16
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "column_four_lines",
+      "capacity_lines": 4,
+      "ways": 1,
+      "sets": 4,
+      "addresses": [
+        0,
+        16,
+        32,
+        48,
+        4,
+        20,
+        36,
+        52,
+        8,
+        24,
+        40,
+        56,
+        12,
+        28,
+        44,
+        60
+      ],
+      "loads": 16,
+      "sum": 120,
+      "hits": 12,
+      "misses": 4,
+      "modeled_line_fills": 4,
+      "trace": [
+        {
+          "step": 1,
+          "address": 0,
+          "line": 0,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 0,
+          "evicted_line": null,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 1,
+          "before": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "step": 2,
+          "address": 16,
+          "line": 1,
+          "offset_bytes": 0,
+          "set": 1,
+          "tag": 0,
+          "hit": false,
+          "value": 4,
+          "evicted_line": null,
+          "fetched_values": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 2,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            [],
+            [],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ],
+            [],
+            []
+          ]
+        },
+        {
+          "step": 3,
+          "address": 32,
+          "line": 2,
+          "offset_bytes": 0,
+          "set": 2,
+          "tag": 0,
+          "hit": false,
+          "value": 8,
+          "evicted_line": null,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 3,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ],
+            [],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 4,
+          "address": 48,
+          "line": 3,
+          "offset_bytes": 0,
+          "set": 3,
+          "tag": 0,
+          "hit": false,
+          "value": 12,
+          "evicted_line": null,
+          "fetched_values": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ]
+        },
+        {
+          "step": 5,
+          "address": 4,
+          "line": 0,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 0,
+          "hit": true,
+          "value": 1,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 1,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ]
+        },
+        {
+          "step": 6,
+          "address": 20,
+          "line": 1,
+          "offset_bytes": 4,
+          "set": 1,
+          "tag": 0,
+          "hit": true,
+          "value": 5,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 2,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 2
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ]
+        },
+        {
+          "step": 7,
+          "address": 36,
+          "line": 2,
+          "offset_bytes": 4,
+          "set": 2,
+          "tag": 0,
+          "hit": true,
+          "value": 9,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 3,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 3
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ]
+        },
+        {
+          "step": 8,
+          "address": 52,
+          "line": 3,
+          "offset_bytes": 4,
+          "set": 3,
+          "tag": 0,
+          "hit": true,
+          "value": 13,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 4,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 4
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 9,
+          "address": 8,
+          "line": 0,
+          "offset_bytes": 8,
+          "set": 0,
+          "tag": 0,
+          "hit": true,
+          "value": 2,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 5,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 5
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 10,
+          "address": 24,
+          "line": 1,
+          "offset_bytes": 8,
+          "set": 1,
+          "tag": 0,
+          "hit": true,
+          "value": 6,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 6,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 6
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 11,
+          "address": 40,
+          "line": 2,
+          "offset_bytes": 8,
+          "set": 2,
+          "tag": 0,
+          "hit": true,
+          "value": 10,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 7,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 7
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ]
+        },
+        {
+          "step": 12,
+          "address": 56,
+          "line": 3,
+          "offset_bytes": 8,
+          "set": 3,
+          "tag": 0,
+          "hit": true,
+          "value": 14,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 8,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 8
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ]
+        },
+        {
+          "step": 13,
+          "address": 12,
+          "line": 0,
+          "offset_bytes": 12,
+          "set": 0,
+          "tag": 0,
+          "hit": true,
+          "value": 3,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 9,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 9
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ]
+        },
+        {
+          "step": 14,
+          "address": 28,
+          "line": 1,
+          "offset_bytes": 12,
+          "set": 1,
+          "tag": 0,
+          "hit": true,
+          "value": 7,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 10,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 10
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ]
+        },
+        {
+          "step": 15,
+          "address": 44,
+          "line": 2,
+          "offset_bytes": 12,
+          "set": 2,
+          "tag": 0,
+          "hit": true,
+          "value": 11,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 11,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 11
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 15
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ]
+        },
+        {
+          "step": 16,
+          "address": 60,
+          "line": 3,
+          "offset_bytes": 12,
+          "set": 3,
+          "tag": 0,
+          "hit": true,
+          "value": 15,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 12,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 15
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 12
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 13
+              }
+            ],
+            [
+              {
+                "line": 1,
+                "tag": 0,
+                "values": [
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "last_used": 14
+              }
+            ],
+            [
+              {
+                "line": 2,
+                "tag": 0,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 15
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "tag": 0,
+                "values": [
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "last_used": 16
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mapping_conflict",
+      "capacity_lines": 2,
+      "ways": 1,
+      "sets": 2,
+      "addresses": [
+        0,
+        32,
+        0,
+        32
+      ],
+      "loads": 4,
+      "sum": 16,
+      "hits": 0,
+      "misses": 4,
+      "modeled_line_fills": 4,
+      "trace": [
+        {
+          "step": 1,
+          "address": 0,
+          "line": 0,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 0,
+          "evicted_line": null,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 1,
+          "before": [
+            [],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 2,
+          "address": 32,
+          "line": 2,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 8,
+          "evicted_line": 0,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 2,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 2
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 3,
+          "address": 0,
+          "line": 0,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 0,
+          "evicted_line": 2,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 3,
+          "before": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 2
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 3
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 4,
+          "address": 32,
+          "line": 2,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 8,
+          "evicted_line": 0,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 4,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 3
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 4
+              }
+            ],
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "name": "two_way_repair",
+      "capacity_lines": 2,
+      "ways": 2,
+      "sets": 1,
+      "addresses": [
+        0,
+        32,
+        0,
+        32
+      ],
+      "loads": 4,
+      "sum": 16,
+      "hits": 2,
+      "misses": 2,
+      "modeled_line_fills": 2,
+      "trace": [
+        {
+          "step": 1,
+          "address": 0,
+          "line": 0,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 0,
+          "evicted_line": null,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 1,
+          "before": [
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ]
+          ]
+        },
+        {
+          "step": 2,
+          "address": 32,
+          "line": 2,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 2,
+          "hit": false,
+          "value": 8,
+          "evicted_line": null,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 2,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 2
+              }
+            ]
+          ]
+        },
+        {
+          "step": 3,
+          "address": 0,
+          "line": 0,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 0,
+          "hit": true,
+          "value": 0,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 1,
+          "misses_so_far": 2,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 2
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 3
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 2
+              }
+            ]
+          ]
+        },
+        {
+          "step": 4,
+          "address": 32,
+          "line": 2,
+          "offset_bytes": 0,
+          "set": 0,
+          "tag": 2,
+          "hit": true,
+          "value": 8,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 2,
+          "misses_so_far": 2,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 3
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 2
+              }
+            ]
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 3
+              },
+              {
+                "line": 2,
+                "tag": 2,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 4
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "prediction",
+      "capacity_lines": 2,
+      "ways": 1,
+      "sets": 2,
+      "addresses": [
+        4,
+        12
+      ],
+      "loads": 2,
+      "sum": 4,
+      "hits": 1,
+      "misses": 1,
+      "modeled_line_fills": 1,
+      "trace": [
+        {
+          "step": 1,
+          "address": 4,
+          "line": 0,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 0,
+          "hit": false,
+          "value": 1,
+          "evicted_line": null,
+          "fetched_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 1,
+          "before": [
+            [],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "step": 2,
+          "address": 12,
+          "line": 0,
+          "offset_bytes": 12,
+          "set": 0,
+          "tag": 0,
+          "hit": true,
+          "value": 3,
+          "evicted_line": null,
+          "fetched_values": [],
+          "hits_so_far": 1,
+          "misses_so_far": 1,
+          "before": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 1
+              }
+            ],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 0,
+                "tag": 0,
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "last_used": 2
+              }
+            ],
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "name": "address_example",
+      "capacity_lines": 2,
+      "ways": 1,
+      "sets": 2,
+      "addresses": [
+        36
+      ],
+      "loads": 1,
+      "sum": 9,
+      "hits": 0,
+      "misses": 1,
+      "modeled_line_fills": 1,
+      "trace": [
+        {
+          "step": 1,
+          "address": 36,
+          "line": 2,
+          "offset_bytes": 4,
+          "set": 0,
+          "tag": 1,
+          "hit": false,
+          "value": 9,
+          "evicted_line": null,
+          "fetched_values": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "hits_so_far": 0,
+          "misses_so_far": 1,
+          "before": [
+            [],
+            []
+          ],
+          "after": [
+            [
+              {
+                "line": 2,
+                "tag": 1,
+                "values": [
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "last_used": 1
+              }
+            ],
+            []
+          ]
+        }
+      ]
+    }
+  ],
+  "invalid_addresses_rejected": [
+    "-4",
+    "2",
+    "64",
+    "True"
+  ],
+  "limits": "Model trace counts only. No actual CPU cache counters, timings, latency, speed ratio, DRAM transaction, prefetch, coherence, writes, virtual-address translation or multicore claims."
+}

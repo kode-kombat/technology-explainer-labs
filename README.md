@@ -87,3 +87,7 @@ No universal speed, compression ratio, entropy or secure-erasure claim follows.
 
 - [HTTPS certificates: expected names and trusted issuers](https-certificates/README.md)
 - [Database transactions: two updates and an abrupt writer exit](database-transactions/README.md)
+
+
+- [CPU cache: an original read-only line-cache model](cpu-cache/README.md)
+- [UTF-8: selected code points and actual file bytes](utf8-bytes/README.md)
