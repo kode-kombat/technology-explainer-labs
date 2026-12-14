@@ -1,0 +1,2 @@
+# Python standard library only. Tested CPython 3.11.15 / zlib 1.2.12.
+# No pip dependencies. Compressed bytes/sizes can vary with implementation.

@@ -58,3 +58,24 @@ Each folder lists its actual tested Python dependencies and complete runnable so
 
 - [AI subtitles: exact-zero, speech and amplitude controls](ai-subtitles/README.md). Reproduce a bounded local Whisper experiment using free synthetic speech and already-cached checkpoints; no hosted model calls or universal filtering claim.
 - [Deleted names and a still-open file](deleted-file/README.md). Follow two names, an ordinary temporary file and an open handle, then recreate the pathname. Not a secure-erasure experiment.
+
+
+## Data lookup and exact reconstruction
+
+- [Database indexes](database-indexes/README.md): run
+  `python3 database-indexes/index_lab.py` from this repository root. Six original
+  in-memory SQLite cases compare an email lookup, an expression mismatch and its
+  matching repair, a missing key and a covering index. Progress callbacks are
+  measured VM-instruction events, not disk reads, rows visited or latency.
+- [Lossless compression](lossless-compression/README.md): run
+  `python3 lossless-compression/compression_lab.py` from this repository root.
+  The script creates its named fixtures in `lossless-compression/output/` and
+  writes `lossless-compression/proof-results.json`; keep unrelated files elsewhere.
+  Real ZIP/DEFLATE round trips and complete archive sizes are separate from the
+  original tagged copying decoder and prefix-code teaching table. Overlap,
+  malformed instructions, inputs that grow and an actual second ZIP are checked.
+
+Both labs use the Python standard library and public toy data, with no server,
+package installation, credentials or hosted service. Their READMEs record tested
+versions and limits; other Python, SQLite or zlib builds can change plans or sizes.
+No universal speed, compression ratio, entropy or secure-erasure claim follows.
