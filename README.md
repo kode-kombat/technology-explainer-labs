@@ -44,3 +44,11 @@ Additional original labs:
 
 - [JPEG explained](jpeg-explained/README.md): original pixel fixtures, controlled encoding and a separate educational transform model.
 - [Randomness explained](randomness-explained/README.md): seeded replay, checkpoints, extra-call divergence and a tiny generator prediction.
+
+
+## AI representations and model operations
+
+- [Text tokens](ai-tokens/README.md): inspect an installed historical vocabulary and a separate original tiny frequency-trained byte-pair model. Not a current hosted-model tokenizer or billing estimate.
+- [Training and inference](ai-training-inference/README.md): trace two numerical parameters through forward calculation, backward gradients, optimizer updates and changed inputs. Not an LLM or product memory/privacy test.
+
+Each folder lists its actual tested Python dependencies and complete runnable source. Installing packages can download dependencies; the already-installed author controls used no hosted calls.
