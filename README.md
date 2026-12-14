@@ -36,3 +36,9 @@ Additional original labs:
   verifiers. Fixed salts are for reproducibility, not real enrollment guidance.
   Sequential derivations use a memory-cost setting associated with about 128 MiB;
   see the lab README for actual tested versions, settings and boundaries.
+
+
+## More original mechanism laboratories
+
+- [JPEG explained](jpeg-explained/README.md): original pixel fixtures, controlled encoding and a separate educational transform model.
+- [Randomness explained](randomness-explained/README.md): seeded replay, checkpoints, extra-call divergence and a tiny generator prediction.
