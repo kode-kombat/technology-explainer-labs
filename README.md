@@ -83,3 +83,7 @@ No universal speed, compression ratio, entropy or secure-erasure claim follows.
 
 - [QR codes: original local encode, cover and decode controls](qr-codes/README.md)
 - [Browser caching: fresh, revalidated and discarded shopping lists](browser-cache/README.md)
+
+
+- [HTTPS certificates: expected names and trusted issuers](https-certificates/README.md)
+- [Database transactions: two updates and an abrupt writer exit](database-transactions/README.md)

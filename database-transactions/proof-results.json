@@ -1,0 +1,137 @@
+{
+  "observed_at": "2026-12-14T07:35:42.649905+00:00",
+  "python": "3.11.15",
+  "sqlite": "3.53.4",
+  "platform": "macOS-26.0.1-arm64-arm-64bit",
+  "method": "spawned writer os._exit(73), then new connection SELECT",
+  "limits": "Process exit, not OS crash/power loss; no timing, concurrent-writer, WAL or full-ACID benchmark.",
+  "cases": [
+    {
+      "case": "autocommit_first",
+      "writer_view_before_exit": {
+        "A": 80,
+        "B": 100
+      },
+      "in_transaction_before_exit": false,
+      "executed_sql": [
+        "UPDATE scores SET points=points-20 WHERE name='A'",
+        "SELECT name, points FROM scores ORDER BY name",
+        "PRAGMA journal_mode",
+        "PRAGMA synchronous"
+      ],
+      "journal_mode": "delete",
+      "synchronous": 2,
+      "exit_code": 73,
+      "reopened_rows": {
+        "A": 80,
+        "B": 100
+      },
+      "reopened_total": 180,
+      "integrity_check": "ok",
+      "journal_before_reopen": {
+        "exists": false,
+        "bytes": 0,
+        "header_first_16_hex": null
+      },
+      "journal_exists_after_read": false,
+      "database_sha256_after_read": "d27f97c65e1d72c2041d402fabdec38e9d5b17ae524f8e1e6573349eedbf08ae"
+    },
+    {
+      "case": "transaction_first",
+      "writer_view_before_exit": {
+        "A": 80,
+        "B": 100
+      },
+      "in_transaction_before_exit": true,
+      "executed_sql": [
+        "BEGIN",
+        "UPDATE scores SET points=points-20 WHERE name='A'",
+        "SELECT name, points FROM scores ORDER BY name",
+        "PRAGMA journal_mode",
+        "PRAGMA synchronous"
+      ],
+      "journal_mode": "delete",
+      "synchronous": 2,
+      "exit_code": 73,
+      "reopened_rows": {
+        "A": 100,
+        "B": 100
+      },
+      "reopened_total": 200,
+      "integrity_check": "ok",
+      "journal_before_reopen": {
+        "exists": true,
+        "bytes": 4616,
+        "header_first_16_hex": "000000000000000000000000b0e845a9"
+      },
+      "journal_exists_after_read": true,
+      "database_sha256_after_read": "00c50772b2562af63bfd3b23a9c3dcc0281dd792654d4d3c871a7d647d3e44b3"
+    },
+    {
+      "case": "transaction_both",
+      "writer_view_before_exit": {
+        "A": 80,
+        "B": 120
+      },
+      "in_transaction_before_exit": true,
+      "executed_sql": [
+        "BEGIN",
+        "UPDATE scores SET points=points-20 WHERE name='A'",
+        "UPDATE scores SET points=points+20 WHERE name='B'",
+        "SELECT name, points FROM scores ORDER BY name",
+        "PRAGMA journal_mode",
+        "PRAGMA synchronous"
+      ],
+      "journal_mode": "delete",
+      "synchronous": 2,
+      "exit_code": 73,
+      "reopened_rows": {
+        "A": 100,
+        "B": 100
+      },
+      "reopened_total": 200,
+      "integrity_check": "ok",
+      "journal_before_reopen": {
+        "exists": true,
+        "bytes": 4616,
+        "header_first_16_hex": "000000000000000000000000e7521425"
+      },
+      "journal_exists_after_read": true,
+      "database_sha256_after_read": "00c50772b2562af63bfd3b23a9c3dcc0281dd792654d4d3c871a7d647d3e44b3"
+    },
+    {
+      "case": "committed_both",
+      "writer_view_before_exit": {
+        "A": 80,
+        "B": 120
+      },
+      "in_transaction_before_exit": false,
+      "executed_sql": [
+        "BEGIN",
+        "UPDATE scores SET points=points-20 WHERE name='A'",
+        "UPDATE scores SET points=points+20 WHERE name='B'",
+        "COMMIT",
+        "SELECT name, points FROM scores ORDER BY name",
+        "PRAGMA journal_mode",
+        "PRAGMA synchronous"
+      ],
+      "journal_mode": "delete",
+      "synchronous": 2,
+      "exit_code": 73,
+      "reopened_rows": {
+        "A": 80,
+        "B": 120
+      },
+      "reopened_total": 200,
+      "integrity_check": "ok",
+      "journal_before_reopen": {
+        "exists": false,
+        "bytes": 0,
+        "header_first_16_hex": null
+      },
+      "journal_exists_after_read": false,
+      "database_sha256_after_read": "c4985943ccfe0b97ce661c6a80043b368cd29ae4e75d133d489bd474a4855a72"
+    }
+  ],
+  "temporary_directory_removed": true
+}

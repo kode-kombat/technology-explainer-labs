@@ -1,0 +1,2 @@
+# Python 3.11+ standard library only. No pip dependencies.
+# sqlite3 and multiprocessing are included with the tested Python installation.

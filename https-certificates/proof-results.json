@@ -1,0 +1,59 @@
+{
+  "platform": "macOS-26.0.1-arm64-arm-64bit",
+  "python": "3.11.15",
+  "python_tls_library": "OpenSSL 3.6.4 25 Aug 2026",
+  "openssl_cli": "LibreSSL 3.3.6",
+  "payload": "GROCERY LIST: apples, bread, milk.\n",
+  "same_leaf_certificate_pem_sha256_for_all_three_cases": "2a3ce32a843503ab55c611ce04e2bb2c27cf3f1454f1bd9c7b628ad301326855",
+  "results": [
+    {
+      "name": "trusted-name",
+      "expected_hostname": "shopping.test",
+      "trust_anchor": "trusted",
+      "check_hostname": true,
+      "verify_mode": "CERT_REQUIRED",
+      "application_bytes_sent": 35,
+      "handshake": "accepted",
+      "tls_version": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "subject_alt_name": [
+        [
+          "DNS",
+          "shopping.test"
+        ]
+      ],
+      "received_text": "GROCERY LIST: apples, bread, milk.\n",
+      "exact_payload_received": true,
+      "plaintext_literal_found_in_tls_record": false,
+      "tls_application_record_bytes": 57
+    },
+    {
+      "name": "wrong-name",
+      "expected_hostname": "other.test",
+      "trust_anchor": "trusted",
+      "check_hostname": true,
+      "verify_mode": "CERT_REQUIRED",
+      "application_bytes_sent": 0,
+      "handshake": "rejected",
+      "verification_code": 62,
+      "verification_message": "Hostname mismatch, certificate is not valid for 'other.test'.",
+      "exact_payload_received": false
+    },
+    {
+      "name": "unknown-issuer",
+      "expected_hostname": "shopping.test",
+      "trust_anchor": "unrelated",
+      "check_hostname": true,
+      "verify_mode": "CERT_REQUIRED",
+      "application_bytes_sent": 0,
+      "handshake": "rejected",
+      "verification_code": 20,
+      "verification_message": "unable to get local issuer certificate",
+      "exact_payload_received": false
+    }
+  ],
+  "temporary_material_removed": true,
+  "operating_system_trust_store_modified": false,
+  "network_sockets_opened": false,
+  "limits": "Three actual local TLS1.3 memory-BIO handshakes. Fresh test CAs are trusted only by explicit client contexts. No browser, public CA issuance, revocation or Certificate Transparency test; no attack or TLS packet capture. Random keys, timestamps, signatures and hashes change on each run. No private keys are written to this JSON."
+}
