@@ -52,3 +52,9 @@ Additional original labs:
 - [Training and inference](ai-training-inference/README.md): trace two numerical parameters through forward calculation, backward gradients, optimizer updates and changed inputs. Not an LLM or product memory/privacy test.
 
 Each folder lists its actual tested Python dependencies and complete runnable source. Installing packages can download dependencies; the already-installed author controls used no hosted calls.
+
+
+## More original standalone experiments
+
+- [AI subtitles: exact-zero, speech and amplitude controls](ai-subtitles/README.md). Reproduce a bounded local Whisper experiment using free synthetic speech and already-cached checkpoints; no hosted model calls or universal filtering claim.
+- [Deleted names and a still-open file](deleted-file/README.md). Follow two names, an ordinary temporary file and an open handle, then recreate the pathname. Not a secure-erasure experiment.

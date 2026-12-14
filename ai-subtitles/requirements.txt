@@ -1,0 +1,6 @@
+# Exact package versions used in the recorded Python 3.11 local run.
+# Installing these packages downloads software. It does not provision ffmpeg,
+# macOS say/Samantha, or cached Whisper tiny/base checkpoints.
+openai-whisper==20250625
+numpy==2.4.6
+torch==2.15.0
